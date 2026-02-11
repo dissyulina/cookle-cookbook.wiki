@@ -1,6 +1,6 @@
 Welcome to the cookle-cookbook wiki!
 
-admin S****u***4***   
+Admin & password in lastpass
 
 ## 🌐 Important URLs
 
