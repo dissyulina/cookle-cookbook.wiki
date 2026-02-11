@@ -12,7 +12,7 @@ admin S****u***4***
 
 ---
 
-To see database: 
+## 📦 To see database: 
 1. Go to cloud.mongodb.com     
 2. Log in   
 3. Click Browse Collection   
@@ -20,7 +20,7 @@ To see database:
 
 ---   
 
-To change admin password:
+## 🛠️ To change admin password:
 1. Upgrade to Starter tier temporarily (same as before)   
 2. Go to Shell tab → Launch Shell   
 3. Run these commands one by one:  
